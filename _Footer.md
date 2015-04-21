@@ -1,4 +1,0 @@
-# Trips #
-Just a bunch of lists of all the trips that I've planned and are planning.
-
-## Planning ##
