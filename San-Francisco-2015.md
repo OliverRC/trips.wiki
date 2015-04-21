@@ -48,6 +48,7 @@
 ## Random ##
 - Buy awesome Lanyards
 - Find car shop - maybe get something
+	- spacers? 20mm?
 
 ## Admin ##
 - [MUNI pass](http://www.sfmta.com/getting-around/transit/fares-passes/visitor-day-passes)
