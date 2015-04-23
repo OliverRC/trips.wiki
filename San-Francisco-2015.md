@@ -53,6 +53,7 @@
 
 ## Admin ##
 - [MUNI pass](http://www.sfmta.com/getting-around/transit/fares-passes/visitor-day-passes)
+- Buy travel guide
 
 ## Links ##
 - [Top 10 bars in San Francisco](http://www.theguardian.com/travel/2013/jun/05/top-10-bars-san-francisco)
