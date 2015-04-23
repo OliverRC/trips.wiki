@@ -44,6 +44,7 @@
 - Watch a Baseball Game
 - Bike ride around
 	- south caleto ferry gate
+- Rent american muscle car and drive to Silicon Valley.
 
 ## Random ##
 - Buy awesome Lanyards
