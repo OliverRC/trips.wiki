@@ -38,6 +38,7 @@
 - "hottest” clubs currently are in the South of Market and Mission districts
 - [AUDIUM](http://www.audium.org/) - Listen to some awesome, 70s-style electronic music in the dark
 - [The Crucible](http://thecrucible.org/)
+- Cheesecake Factory
 
 ## Activites ##
 - [San Francisco Pillow Fight Club](http://www.yelp.com/biz/san-francisco-pillow-fight-club-san-francisco?osq=fun+things+to+do+young+adults
