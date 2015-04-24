@@ -53,6 +53,8 @@
 - Bike ride around
 	- south caleto ferry gate
 - Rent american muscle car and drive to Silicon Valley.
+- Mavericks 
+    - watch sunset 
 
 ## Random ##
 - Buy awesome Lanyards
