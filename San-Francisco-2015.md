@@ -66,7 +66,8 @@
 - [MUNI pass](http://www.sfmta.com/getting-around/transit/fares-passes/visitor-day-passes)
 - Buy travel guide
 - Alamo UK car rental
- 
+- US sim card
+
 ## Links ##
 - [Top 10 bars in San Francisco](http://www.theguardian.com/travel/2013/jun/05/top-10-bars-san-francisco)
 - [10 THINGS NOT TO MISS IN SAN FRANCISCO](http://www.sanfrancisco.travel/article/10-things-not-miss-san-francisco)
