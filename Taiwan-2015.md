@@ -26,6 +26,7 @@
 - Long Shan Temple 
 - highest Starbucks in the world - 110, Taiwan, Taipei City No.45 Xinyi District.
 - Shi Fen Waterfall
+- Taiwan’s Disneyland Leofoo Village Theme Park - I want to go to there
 
 ## Nightlife 
 - **Barcode** - A swanky lounge bar in the Taipei 101 area
@@ -41,5 +42,4 @@
 - http://www.taiwanese-secrets.com/taipei-101-tower.html
 - http://www.thesmartlocal.com/read/things-to-do-taipei
 - http://www.taiwanese-secrets.com/nightlife-in-taipei-taiwan.html
-
 
