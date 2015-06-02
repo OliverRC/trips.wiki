@@ -22,7 +22,7 @@
 - Filtered Coffee
 - Taipei 101 Tower
 - Golden Waterfall
-- Yin Yang Sea
+- Yin Yang Sea - MUST GO!
 - Long Shan Temple 
 - highest Starbucks in the world - 110, Taiwan, Taipei City No.45 Xinyi District.
 - Shi Fen Waterfall
