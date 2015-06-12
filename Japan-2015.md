@@ -32,7 +32,7 @@
 - Pachinko Parlor
 - **Ikebukuro Earthquake Museum** - Brave enough to experience what a 7 point earthquake feels like?
 - Shizuoka Hobby Show
-- [Yoyogi park on a Sunday](http://www.japan-talk.com/jt/new/yoyogi-park)
+- [Yoyogi park on a Sunday!!!!!!!!](http://www.japan-talk.com/jt/new/yoyogi-park)
 - Odaiba
 - Shimbashi Nightlife
 - Sensoji Temple
