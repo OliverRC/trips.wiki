@@ -1,15 +1,14 @@
 # Clubs #
+These all sound amazing :D
 - Cargo
-This cool venue housed under railway arches showcases an incredibly diverse range of music to a warm and friendly crowd. Cargo's tasty global street food canteen is not to be missed either. Free entry before 10pm on Fridays.
-
 - Corsica Studios
-Expect an arty, friendly crowd including plenty of students at this award-winning arts and entertainment venue. Corsica Studios in South London offers two rooms of music and a bar. A great choice if you're into dubstep and garage. The place to go for new, exciting and experimental sounds. 
-
 - Egg London
-Egg London is a stylish venue spread across three intimate floors. Reminiscent of an Ibiza club, it's the outdoor courtyard that really makes Egg stand out. Cool off, chill out and have a drink under the night sky. Watch the sun come up at Egg's Sunday morning breakfast session.
-
 - Electric Brixton
-Electric Brixton opened its doors in September 2011 following a million pound investment, maintaining many of the club's original features and installing a new sound system. This is one of South London's best dance venues, hosting regular drum'n'bass, electronica and dance nights, plus big name DJs and live acts.
+- Fabric 
+- Koko (seems fun)
+- Ministry of Sound - super club
+- Studio 338
+- XOYO
 
 # Places #
 - Icebar London
@@ -37,3 +36,4 @@ Electric Brixton opened its doors in September 2011 following a million pound in
 
 # Links #
 - 105 UNUSUAL THINGS TO DO IN LONDON - http://curious-london.co.uk/bucketlist/
+- Top 10 London Clubs - http://www.visitlondon.com/things-to-do/nightlife/club/top-10-london-clubs
