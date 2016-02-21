@@ -22,7 +22,8 @@ These all sound amazing :D
 - Covent Garden
 - Camden Market
 - Regent’s Park
- 
+- Harrods 
+
 # Things to Do #
 - London Loo Tour - http://www.lootours.com/ - lol
 - Parkour Generations - http://parkourgenerations.com/training/
