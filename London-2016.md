@@ -55,21 +55,21 @@ Time Out London –obvs.
 - http://www.thisisyourkingdom.co.uk/
 - http://www.dontpaniconline.com/events/london
 
-## Clubs ##
+## Clubs
 Your list of clubs looks good. I’d recommend checking out  Resident advisor for info on upcoming club nights (they list the big and the small underground stuff) - http://www.residentadvisor.net/local.aspx?ai=13
 - Fabric is London’s famous ‘big’ club (DnB, tech house, deep house etc.) and they get all the big DJ’s. Worth a visit once in your life.
 - Corsica studios is supposed to be cool located in an abandoned car park
 - Ministry of Sound is very out of the way and a touristy club with a shit crowd IMO.
 - Egg is a late night drug den that stays open for days on end – a last resort.
  
-## Best areas/ bars for live music ## 
+## Best areas/ bars for live music
 - Camden: ( Barfly, proud, lock tavern, Hawley arms, The Jazz cafe)
 - Shoreditch/ Brick lane: (1001, 93 feet east, Vibe bar, Favela chic, The Book Club, Basing house… 
 - Notting Hill:  Notting Hill arts club (Interesting world music nights mid-week)
 - Brixton academy: Best gig venue in London IMO
 - Soho: – ‘Aint Nothing But’ is a banging blues bar that is well worth a visit. Behind Carnaby Street is also a cool, famous London spot  http://www.aintnothinbut.co.uk/
 
-## Random places ##
+## Random places
 - The breakfast club - Awesome all day breakfast with good music and good vibes. http://www.thebreakfastclubcafes.com/ (I used to pretty much live in the Hoxton square bracch on a Sunday)
 - Cahoots – Underground blitz themed bar http://cahoots-london.com/ (haven’t been but supposed to be quite a novelty)
 - Lobster and Burger http://www.burgerandlobster.com/ Does what it says on the tin
@@ -77,7 +77,7 @@ Your list of clubs looks good. I’d recommend checking out  Resident advisor fo
 - The Oxo tower http://www.harveynichols.com/oxo-tower-london Perfect place to end a day on the Southbank. Expensive, but great food, spectacular views across the River Thames and cocktails
 - Bloomsbury bowling  - bowling lanes/ diner/ karaoke rooms/ salsa DJ that goes until 3am. Always a fun night - http://www.bloomsburybowling.com/
 
-## Art galleries ( if you’re feeling cultural) ## 
+## Art galleries ( if you’re feeling cultural)
 - Tate modern/ Tate Britain http://www.tate.org.uk/
 
 - The RA http://www.royalacademy.org.uk/
