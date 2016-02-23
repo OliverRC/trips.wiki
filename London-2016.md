@@ -37,7 +37,7 @@ These all sound amazing :D
 
 # Ruth's List of Epicness #
 East London is pretty much where all the cool kids hang out.
-Brick lane (Bar 1001, Roughtrade East, Great Indian food), Old street) 
+- Brick lane (Bar 1001, Roughtrade East, Great Indian food), Old street) 
 - Dalston (Passing clouds, The Haggerston pub, Vortex jazz club, Great Vietnamese food)
 - Hackney fields, Broadway market, Bethnal Green are my old hang outs. 
 
@@ -78,26 +78,26 @@ Your list of clubs looks good. I’d recommend checking out  Resident advisor fo
 - Bloomsbury bowling  - bowling lanes/ diner/ karaoke rooms/ salsa DJ that goes until 3am. Always a fun night - http://www.bloomsburybowling.com/
 
 ## Art galleries ( if you’re feeling cultural) ## 
-·         Tate modern/ Tate Britain http://www.tate.org.uk/
+- Tate modern/ Tate Britain http://www.tate.org.uk/
 
-·         The RA http://www.royalacademy.org.uk/
+- The RA http://www.royalacademy.org.uk/
 
-·         Saatchi Gallery http://www.saatchi-gallery.co.uk/ (Free and always full of amazing modern art. I saw a great Russian exhib when I was there. Also Partridges food store and food market on a Saturday is well worth a visit)
+- Saatchi Gallery http://www.saatchi-gallery.co.uk/ (Free and always full of amazing modern art. I saw a great Russian exhib when I was there. Also Partridges food store and food market on a Saturday is well worth a visit)
 
-·         The Serpentine gallery http://www.serpentinegallery.org/ - (Tiny but perfectly formed little gallery in the heart of Hyde Park. Perfect on a sunny day.)
+- The Serpentine gallery http://www.serpentinegallery.org/ - (Tiny but perfectly formed little gallery in the heart of Hyde Park. Perfect on a sunny day.)
 
-·         National Portrait Gallery http://portrait.gov.au/?gclid=COux3u32qrcCFQRapQodsR8A3Q Full of history and a great bar/ restaurant on the top floor with stunning city views
+- National Portrait Gallery http://portrait.gov.au/?gclid=COux3u32qrcCFQRapQodsR8A3Q Full of history and a great bar/ restaurant on the top floor with stunning city views
 
-·         The Wallace Collection ­ one of our ancestors – Lady Carnac – is on the wall here!  http://www.wallacecollection.org/
+- The Wallace Collection ­ one of our ancestors – Lady Carnac – is on the wall here!  http://www.wallacecollection.org/
 
 My favourite small galleries
-·         Pure Evil gallery, Leonard st. off Old street http://www.pureevilclothing.com/ (There are a few cool places on Leonard street – The Book club being one)
+- Pure Evil gallery, Leonard st. off Old street http://www.pureevilclothing.com/ (There are a few cool places on Leonard street – The Book club being one)
 
-·         Stolen space gallery http://www.stolenspace.com/
+- Stolen space gallery http://www.stolenspace.com/
 
-·         Brick lane print club http://www.printclublondon.com/shop/brick_lane/
+- Brick lane print club http://www.printclublondon.com/shop/brick_lane/
 
-·         Graffik gallery http://graffikgallery.com/
+- Graffik gallery http://graffikgallery.com/
 
 # Links #
 - 105 UNUSUAL THINGS TO DO IN LONDON - http://curious-london.co.uk/bucketlist/
