@@ -1,0 +1,24 @@
+- London Eye
+- Big Ben
+- River Taxi 
+ - Best Taxi Driver in the World
+- The Shard - went up
+- Walked Around Cobham area
+- BFI IMAX Deadpool
+- Pub Crawl in Piccadilly
+- Camden Market
+- High Street in Islington (Nicola)
+ - Slim Jims Liquor Store
+- Visited Family
+ - Aidan
+ - Christine
+ - Max
+ - Oscar
+ - Bernie
+ - Nicky
+- Tower of London
+- Wimbledon Tennis Courts
+- Tower Bridge day and night
+- Walked South Bank
+- Breakfast Club - speak easy (Rebecca)
+- Meat and Bun (Max and John)
